@@ -32,6 +32,8 @@ img{max-width:100%}
   --display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;
   --body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
   --mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+  /* Masthead banner: the dark plum of the hat icon's background (same in light and dark mode) */
+  --banner:#2f1a5e; --banner-2:#3a2272;
 }
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
   --bg:#18110c; --surface:#231912; --fg:#f6ece4; --muted:#bfaa9b; --line:#3b2b1f;
@@ -61,9 +63,9 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--warm);outline-offse
 
 /* Masthead */
 header{position:relative;overflow:hidden;display:flex;flex-direction:column;gap:8px;padding:22px 22px 20px;border-radius:18px;color:var(--on-brand);
-  background:radial-gradient(120% 140% at 100% 0%,var(--brand-2) 0%,var(--brand) 60%);box-shadow:var(--shadow)}
+  background:radial-gradient(120% 140% at 100% 0%,var(--banner-2) 0%,var(--banner) 60%);box-shadow:var(--shadow)}
 header::after{content:"";position:absolute;right:-14px;bottom:-18px;width:150px;height:150px;opacity:.16;pointer-events:none;
-  background:no-repeat center/contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M46 8 C50 34 56 40 84 46 C56 52 50 58 46 88 C42 58 36 52 8 46 C36 40 42 34 46 8Z' fill='white'/%3E%3Cpath d='M80 66 C82 76 84 78 94 80 C84 82 82 84 80 94 C78 84 76 82 66 80 C76 78 78 76 80 66Z' fill='%232f1a5e'/%3E%3C/svg%3E")}
+  background:no-repeat center/contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M46 8 C50 34 56 40 84 46 C56 52 50 58 46 88 C42 58 36 52 8 46 C36 40 42 34 46 8Z' fill='white'/%3E%3Cpath d='M80 66 C82 76 84 78 94 80 C84 82 82 84 80 94 C78 84 76 82 66 80 C76 78 78 76 80 66Z' fill='%23e8761c'/%3E%3C/svg%3E")}
 header .eyebrow{color:var(--warm-on-brand)}
 header .meta{color:var(--on-brand-muted)}
 header h1{color:var(--on-brand)}
